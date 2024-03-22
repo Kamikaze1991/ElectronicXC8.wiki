@@ -31,10 +31,10 @@ en mencionado pic tenemos puertos analogicos, AN0, etc..., si queremos trabajar 
 hay que configurar ese ecenario con la siguiente linea de codigo
 `ADCON1bits.PCFG=0x0f;`
 
-la seleccion del puerto del pin se la selecciona de la siguiente manera
+la direccion del pin se hace referencia de la siguiente manera
 `TRISAbits.RA0`
 y sirve para definir si el puerto en ecencia sera de entrada o de salida
 `LATAbits.LA0` 
 sirve para  establecer el valor en el pin especifico A0
 `PORTAbits.RA1`
-recibira un valor 1 o 0, y es de lectura
+devolvera un valor 1 o 0, valor actual del pin
